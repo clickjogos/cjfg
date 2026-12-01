@@ -1264,5 +1264,43 @@
       ]
     },
     "iconeUrl": "https://raw.githubusercontent.com/clickjogos/cjfg/main/FlashGames/Super%20Mario%20Flash%202/icon.jpg"
+  },
+  {
+    "id": 228,
+    "titulo": "Whack the Serial Killer: Escape from Torture",
+    "descricao": "Ajude o prisioneiro a escapar das garras de um serial killer usando objetos ao redor para dar o troco e eliminar o assassino. Explore o cenário e clique nos itens certos para descobrir todas as formas criativas e brutais de derrotá-lo.",
+    "categorias": [
+      "Ação",
+      "Terror",
+      "Engraçado",
+      "Puzzle",
+      "Agilidade"
+    ],
+    "swfUrl": "https://raw.githubusercontent.com/clickjogos/cjfg/main/FlashGames/Whack%20the%20Serial%20Killer%20Escape%20from%20Torture/whack_the_serial_killer_escape_from_torture.swf",
+    "previewBaixa": "https://raw.githubusercontent.com/clickjogos/cjfg/main/FlashGames/Whack%20the%20Serial%20Killer%20Escape%20from%20Torture/preview_lq.jpg",
+    "previewOriginal": "https://raw.githubusercontent.com/clickjogos/cjfg/main/FlashGames/Whack%20the%20Serial%20Killer%20Escape%20from%20Torture/preview.jpg",
+    "possuiIcone": true,
+    "controles": {
+      "botaoEsquerdo": true,
+      "descBotaoEsquerdo": "Interagir",
+      "botaoDireito": false,
+      "descBotaoDireito": "",
+      "ctrl": false,
+      "descCtrl": "",
+      "shift": false,
+      "descShift": "",
+      "alt": false,
+      "descAlt": "",
+      "tab": false,
+      "descTab": "",
+      "espaco": false,
+      "descEspaco": "",
+      "setas": false,
+      "descSetas": "Movimentação",
+      "wasd": false,
+      "descWasd": "Movimentação",
+      "teclas": []
+    },
+    "iconeUrl": "https://raw.githubusercontent.com/clickjogos/cjfg/main/FlashGames/Whack%20the%20Serial%20Killer%20Escape%20from%20Torture/icon.jpg"
   }
 ]
